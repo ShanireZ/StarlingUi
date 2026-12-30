@@ -70,6 +70,7 @@ A neutral sans-serif (Helvetica-like) is the safest UI choice. When unsure, star
 ```css
 font-family: -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue;
 ```
+*(In production CSS, append a generic fallback such as `, sans-serif`.)*
 
 ### Ignore Typefaces with Less Than Five Weights
 
@@ -224,3 +225,12 @@ Normal sentence case gives the eye rich shape clues: letters sitting at x-height
 .heading-from-body-font { font-size: 48px; letter-spacing: -0.05em; } /* tune per typeface */
 .label-uppercase        { text-transform: uppercase; letter-spacing: 0.05em; }
 ```
+
+---
+
+## CJK / Non-Latin Adaptation Note
+
+These principles originate from Latin-script UIs. When styling Chinese, Japanese, or Korean copy:
+- **Line length:** full-width CJK glyphs pack roughly twice the visual density of Latin letters—aim for roughly **`25–40` CJK characters** per line rather than `45–75` Latin characters.
+- **Script differences:** CJK has no uppercase, ascenders/descenders, x-height contrast, or English word-break hyphenation; skip uppercase tracking and `hyphens: auto` on pure CJK paragraphs.
+- **Weight floor:** dense CJK strokes break down faster at thin weights than Latin—keep the `≥ 400` weight floor even more strictly.

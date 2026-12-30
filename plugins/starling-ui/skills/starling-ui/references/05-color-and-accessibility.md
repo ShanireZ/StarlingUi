@@ -156,7 +156,7 @@ Placing white text on colored backgrounds (badges, tags, banners) often forces t
 **Fix:** invert polarity—use a **light tinted background** with **dark saturated text** of the same hue. The hue stays expressive while receding politely into the hierarchy.
 
 ```css
-/* Loud & distracting or failing contrast */
+/* Loud & distracting (passes AA at 4.67:1, yet pulls too much focus; lighter mid-tones like hsl(160, 65%, 42%) fail at 2.73:1) */
 .badge-loud { background: hsl(160, 72%, 30%); color: #fff; }
 
 /* Accessible and hierarchically calm (6.43:1 AA) */

@@ -16,6 +16,8 @@ Polish does not always require *adding* new UI elements—make existing browser 
 - **Form checkboxes & radio buttons:** replace sterile browser defaults with **custom brand-colored checked states** (`accent-color` for quick wins or custom controls for full styling).
 
 ```css
+.feature-bullets { list-style: none; padding: 0; }
+.control-brand   { accent-color: hsl(218, 78%, 50%); } /* custom checkbox/radio color */
 .link-highlight {
   color: hsl(215, 28%, 17%);
   font-weight: 600;
@@ -55,7 +57,8 @@ Even with solid hierarchy, spacing, and typography, large white expanses can fee
 
 ```css
 .section-gradient {
-  background: linear-gradient(135deg, hsl(215, 80%, 52%), hsl(240, 75%, 56%)); /* 25 deg apart (<= 30 deg) */
+  background: linear-gradient(135deg, hsl(215, 80%, 48%), hsl(240, 75%, 56%)); /* 25° apart (<= 30°); stops 5.08:1 and 7.19:1 vs #fff */
+  color: #fff;
 }
 ```
 

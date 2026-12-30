@@ -65,11 +65,23 @@ Tinting a photo with a single brand color both stabilizes text contrast and harm
 .hero-tint-wrap {
   position: relative;
   isolation: isolate;
-  background: hsl(218, 78%, 42%); /* solid brand fill */
+  overflow: hidden;
+  background: hsl(218, 78%, 42%); /* solid brand fill (6.79:1 vs #fff) */
 }
 .hero-tint-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   filter: contrast(0.8) grayscale(100%); /* Steps 1 & 2 */
   mix-blend-mode: multiply;              /* Step 3 */
+  z-index: 0;
+}
+.hero-tint-wrap .hero-content {
+  position: relative;
+  z-index: 1; /* keep white text in a sibling above so it is never multiplied */
+  color: #fff;
 }
 ```
 

@@ -70,3 +70,7 @@ Use this checkable audit rubric when reviewing or refactoring any web/app interf
 - [ ] True **empty state** designed with illustration + prominent CTA, **hiding** dead tabs/filters/sort controls?
 - [ ] Unnecessary 4-sided borders replaced with **box shadow**, **two distinct backgrounds**, or **extra spacing**?
 - [ ] High-value dropdowns, non-sortable paired table columns, and important radio groups reconsidered beyond sterile defaults?
+
+---
+
+*(Note: Chapter 9 — Leveling Up — describes ongoing design-eye practice rather than per-screen review items; see [08-polish-and-components.md](08-polish-and-components.md) Part B.)*

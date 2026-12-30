@@ -96,7 +96,7 @@ Complete terminology mapping for consistent communication across English, Simpli
 | foreground | 前景 | 前景 | |
 | border | 边框 | 邊框 | |
 | divider | 分隔线 | 分隔線 | |
-| viewport | 视口 | 視窗 | |
+| viewport | 视口 | 檢視區 | Also written 視口 in some zh-TW docs; distinct from 視窗 (window) |
 | responsive | 响应式 | 響應式 | |
 | proximity | 邻近性 | 鄰近性 | |
 | heading | 标题 | 標題 | |

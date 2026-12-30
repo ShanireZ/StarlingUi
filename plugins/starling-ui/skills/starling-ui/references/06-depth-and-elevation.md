@@ -34,7 +34,7 @@ First decide the element's physical profile; because viewers typically look slig
 ```
 
 **Inset / recessed elements (e.g., upload well, text input, checkbox)**
-1. Highlight the **bottom outer lip** slightly so it appears angled toward the sky.
+1. Highlight the **bottom outer lip** slightly (via `border-bottom` or a positive-Y outer `box-shadow`) so it appears angled toward the sky.
 2. Add a **small dark inset shadow** at the top edge (positive vertical offset so it never leaks along the bottom).
 
 ```css

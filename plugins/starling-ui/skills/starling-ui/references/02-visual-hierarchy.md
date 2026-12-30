@@ -34,9 +34,9 @@ Relying solely on font size produces oversized headlines and unreadably tiny met
 **Hard readability floor:** avoid font weights **below `400`** (such as `200`/`300`) for UI and small text—they may work on giant display headlines, but collapse at small sizes. De-emphasize with lighter color or smaller size instead.
 
 ```css
-.title     { font-size: 16px; font-weight: 600; color: hsl(215, 28%, 17%); }
-.meta      { font-size: 14px; font-weight: 400; color: hsl(215, 16%, 45%); }
-.copyright { font-size: 12px; font-weight: 400; color: hsl(215, 14%, 60%); }
+.title     { font-size: 16px; font-weight: 600; color: hsl(215, 28%, 17%); } /* 14.68:1 vs #fff */
+.meta      { font-size: 14px; font-weight: 400; color: hsl(215, 18%, 35%); } /* 7.37:1 vs #fff */
+.copyright { font-size: 12px; font-weight: 400; color: hsl(215, 16%, 47%); } /* 4.70:1 vs #fff (AA) */
 ```
 
 ---
@@ -69,8 +69,8 @@ When a primary element does not stand out and adding more weight, size, or color
 
 ```css
 /* De-emphasize inactive peers instead of over-styling active state */
-.nav-item           { color: hsl(215, 16%, 52%); font-weight: 500; }
-.nav-item.is-active { color: hsl(215, 28%, 17%); font-weight: 600; }
+.nav-item           { color: hsl(215, 16%, 45%); font-weight: 500; } /* 5.06:1 vs #fff (AA) */
+.nav-item.is-active { color: hsl(215, 28%, 17%); font-weight: 600; } /* 14.68:1 vs #fff */
 
 /* Let sidebar recede onto the page canvas */
 .sidebar { background: transparent; }
@@ -160,7 +160,7 @@ Icons—especially **solid filled icons**—pack heavy pixel mass. Placed beside
 
 ```css
 .nav-item      { color: hsl(215, 25%, 24%); }
-.nav-item svg  { color: hsl(215, 16%, 55%); } /* lower contrast offsets heavy icon fill */
+.nav-item svg  { color: hsl(215, 16%, 55%); } /* 3.56:1 vs #fff (>= 3:1 non-text); softens heavy icon fill */
 ```
 
 ### Using Weight to Compensate for Contrast
