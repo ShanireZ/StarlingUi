@@ -20,7 +20,7 @@ Relying solely on font size produces oversized headlines and unreadably tiny met
 - Bolding a primary element lets you keep a reasonable font size while still signaling priority.
 - Softening supporting copy's color communicates secondary status without shrinking text below readable limits.
 
-### Recommended Minimums for Most Interfaces
+**Recommended minimums for most interfaces**
 
 **Text colors (2–3 tiers):**
 1. **Dark neutral** — primary content (article titles, main values, key headings).

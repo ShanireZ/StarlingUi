@@ -23,6 +23,8 @@ Polish does not always require *adding* new UI elements—make existing browser 
   font-weight: 600;
   text-decoration: none;
   box-shadow: inset 0 -0.35em 0 hsla(252, 85%, 70%, 0.35);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone; /* keeps thick underline clean when wrapped across lines */
 }
 ```
 

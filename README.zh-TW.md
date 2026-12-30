@@ -23,7 +23,7 @@ Starling UI（`starling-ui`）是一個可攜式 Agent Skill，將面向開發�
 1. [01-process-and-systems.md](plugins/starling-ui/skills/starling-ui/references/01-process-and-systems.md) — 從功能出發、低保真迭代、產品個性與受約束體系
 2. [02-visual-hierarchy.md](plugins/starling-ui/skills/starling-ui/references/02-visual-hierarchy.md) — 字重與顏色建立層級、禁止彩底灰字、標籤策略、視覺與文件層級分離、操作金字塔
 3. [03-layout-and-spacing.md](plugins/starling-ui/skills/starling-ui/references/03-layout-and-spacing.md) — 留白減法、16px 基準非線性間距階梯、畫布與格線邊界、獨立縮放與鄰近性
-4. [04-typography.md](plugins/starling-ui/skills/starling-ui/references/04-typography.md) — 手工字號階梯、`em` 陷阱、字體篩選、行長、基線對齊、行高、連結、對齊與字距
+4. [04-typography.md](plugins/starling-ui/skills/starling-ui/references/04-typography.md) — 手工字級階梯、`em` 陷阱、字體篩選、行長、基線對齊、行高、連結、對齊與字距
 5. [05-color-and-accessibility.md](plugins/starling-ui/skills/starling-ui/references/05-color-and-accessibility.md) — HSL 與 HSB、100–900 色階建構、感知亮度公式、色相旋轉、冷暖灰、WCAG 對比度與色盲冗餘
 6. [06-depth-and-elevation.md](plugins/starling-ui/skills/starling-ui/references/06-depth-and-elevation.md) — 頂光模擬、5 檔單層與雙層陰影、扁平層次感、元素重疊與隱形邊框
 7. [07-images-and-media.md](plugins/starling-ui/skills/starling-ui/references/07-images-and-media.md) — 照片選取、圖文對比度（遮罩/降對比/三步著色/光暈）、圖示與截圖縮放、使用者上傳裁切與防滲色

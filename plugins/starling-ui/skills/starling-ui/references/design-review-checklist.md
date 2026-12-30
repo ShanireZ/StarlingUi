@@ -45,7 +45,7 @@ Use this checkable audit rubric when reviewing or refactoring any web/app interf
 - [ ] Complete shade ramps upfront: **8–10 greys** (no pure `#000`), **1–2 primaries × 5–10 shades**, **semantic/categorical accents × 5–10 shades**?
 - [ ] Saturation boosted toward light/dark ends; hue rotated (≤ `20°–30°`) toward `60°/180°/300°` (brighter) or `0°/120°/240°` (darker) — especially yellow → orange?
 - [ ] Consistent cool (blue) or warm (yellow/orange) grey temperature across all lightness stops?
-- [ ] WCAG contrast met: **`≥ 4.5:1`** normal (`< ~18px`), **`≥ 3:1`** large text; loud pills flipped to **light tint + dark saturated text**; colored secondary text on dark panels hue-rotated toward a brighter peak?
+- [ ] WCAG 2.1 contrast met: **`≥ 4.5:1`** normal (`< 24px` regular / `< 18.66px` bold), **`≥ 3:1`** large (`≥ 24px` regular / `≥ 18.66px` bold); loud pills flipped to **light tint + dark saturated text**; colored secondary text on dark panels hue-rotated toward a brighter peak?
 - [ ] Meaning never relies on color alone (icons/signs on deltas, shade/lightness contrast + markers/dashes on charts)?
 
 ## 6. Depth & Elevation (`06-depth-and-elevation.md`)

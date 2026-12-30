@@ -25,7 +25,7 @@ Codex、Claude Code、Antigravity に対応するマルチホスト plugin リ�
 3. [03-layout-and-spacing.md](plugins/starling-ui/skills/starling-ui/references/03-layout-and-spacing.md) — 余白の引き算、16px 基準の非線形スケール、キャンバスとグリッドの限界、独立スケーリング、近接性
 4. [04-typography.md](plugins/starling-ui/skills/starling-ui/references/04-typography.md) — 手作りタイプスケール、`em` の罠、フォント選定、行長、ベースライン揃え、行高、リンク、整列、字間
 5. [05-color-and-accessibility.md](plugins/starling-ui/skills/starling-ui/references/05-color-and-accessibility.md) — HSL と HSB、100–900 階調作成、知覚輝度式、色相回転、寒暖グレー、WCAG コントラスト、色覚多様性対応
-6. [06-depth-and-elevation.md](plugins/starling-ui/skills/starling-ui/references/06-depth-and-elevation.md) — 上方光源の再現、5 段階の単層・二層シャドウ、フラットな奥行き、重なりと透明ボーダー
+6. [06-depth-and-elevation.md](plugins/starling-ui/skills/starling-ui/references/06-depth-and-elevation.md) — 上方光源の再現、5 段階の単層・二層シャドウ、フラットな奥行き、重なりと背景色と同色の不可視ボーダー
 7. [07-images-and-media.md](plugins/starling-ui/skills/starling-ui/references/07-images-and-media.md) — 写真選定、画像上テキストのコントラスト確保（オーバーレイ/低コントラスト化/3 段ティント/ハロー）、縮小拡大ルール、投稿画像の切り抜きとにじみ防止
 8. [08-polish-and-components.md](plugins/starling-ui/skills/starling-ui/references/08-polish-and-components.md) — デフォルト要素の強化、アクセントボーダー、背景装飾、空状態、ボーダー削減、定番コンポーネントの再考と継続的改善
 9. [design-review-checklist.md](plugins/starling-ui/skills/starling-ui/references/design-review-checklist.md) — 全 9 章を横断する検証可能な UI レビュー・リファクタリングチェックリスト

@@ -32,12 +32,22 @@ Place a semi-transparent **scrim** between image and text:
 - **White overlay** lifts deep shadows so **dark text** reads cleanly.
 
 ```css
+.hero-overlay {
+  position: relative;
+  overflow: hidden;
+}
 .hero-overlay::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: hsla(220, 30%, 10%, 0.55); /* tune to hit >= 4.5:1 on brightest pixel */
+  z-index: 0;
+  background: hsla(220, 30%, 10%, 0.60); /* clamps pure #fff glare to 4.69:1 vs #fff (AA normal) */
   pointer-events: none;
+}
+.hero-overlay .hero-content {
+  position: relative;
+  z-index: 1;
+  color: #fff;
 }
 ```
 
@@ -49,9 +59,10 @@ A uniform overlay darkens or brightens the *entire* photo evenly. Lowering the p
 
 ```css
 .hero-img-low-contrast {
-  filter: contrast(0.6) brightness(0.75); /* lower contrast, compensate brightness */
+  filter: contrast(0.6) brightness(0.55); /* clamps pure #fff to rgb(112,112,112) = 4.95:1 vs #fff */
 }
 ```
+*(Keep overlay text in a sibling with `position: relative; z-index: 1;` above the positioned `<img>` so the filter does not darken text. For pure white glare, `brightness(0.75)` leaves `#fff` at only `2.85:1`, failing both `4.5:1` and `3:1`.)*
 
 ### Colorize the Image
 

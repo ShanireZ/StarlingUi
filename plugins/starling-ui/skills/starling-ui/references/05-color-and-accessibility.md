@@ -134,9 +134,9 @@ Reference 5-stop HSL comparison across identical lightness stops (`28%, 43%, 58%
 
 ## 5.6 Accessible Doesn't Have to Mean Ugly
 
-Follow **WCAG contrast ratio** minimums:
-- **Normal text (`< ~18px`):** **`≥ 4.5:1`** (AA) / **`≥ 7:1`** (AAA).
-- **Large text (`≥ ~18px` bold / `≥ 24px` regular):** **`≥ 3:1`** (AA).
+Follow **WCAG 2.1 contrast ratio** minimums:
+- **Normal text (`< 24px` regular / `< 18.66px` bold; roughly `< ~18px` as a quick rule):** **`≥ 4.5:1`** (AA) / **`≥ 7:1`** (AAA).
+- **Large text (`≥ 24px` / `18pt` regular, or `≥ 18.66px` / `14pt` bold):** **`≥ 3:1`** (AA). *(Note: `20px` regular text still counts as normal text and requires `4.5:1`.)*
 
 Benchmark neutral greys on `#ffffff`:
 

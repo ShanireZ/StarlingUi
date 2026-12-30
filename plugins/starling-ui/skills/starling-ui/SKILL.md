@@ -50,7 +50,7 @@ Load every reference file relevant to the task before specifying CSS or diagnosi
 | Type scale | 11-stop whole-pixel/`rem` scale (`12, 14, 16, 18, 20, 24, 30, 36, 48, 60, 72px`); never `em` | `04-typography.md` |
 | Prose & leading | `45–75` chars (`20–35em`); `line-height` `~1.5` narrow → `2.0` wide, down to `1.0` on large headlines | `04-typography.md` |
 | Tracking | Tighten wide body-font headlines (`~-0.05em` max); loosen all-caps (`~+0.05em`) | `04-typography.md` |
-| Color & WCAG | `8–10` greys, `1–2` primaries + accents × `5–10` shades; hue shift `≤ 20–30°`; AA `4.5:1` (`< ~18px`) / `3:1` large | `05-color-and-accessibility.md` |
+| Color & WCAG | `8–10` greys, `1–2` primaries + accents × `5–10` shades; hue shift `≤ 20–30°`; AA `4.5:1` normal / `3:1` large (`≥ 24px` or `≥ 18.66px` bold) | `05-color-and-accessibility.md` |
 | Elevation | 5 levels; two-layer shadows fade ambient occlusion to **none** at level 5 | `06-depth-and-elevation.md` |
 | Background gradients | Two hues `≤ 30°` apart; low-contrast full or single-edge patterns | `08-polish-and-components.md` |
 
