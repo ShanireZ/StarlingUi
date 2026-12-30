@@ -16,7 +16,7 @@ Polish does not always require *adding* new UI elements—make existing browser 
 - **Form checkboxes & radio buttons:** replace sterile browser defaults with **custom brand-colored checked states** (`accent-color` for quick wins or custom controls for full styling).
 
 ```css
-.feature-bullets { list-style: none; padding: 0; }
+.feature-bullets { list-style: none; padding: 0; } /* add role="list" on <ul> for Safari/VoiceOver */
 .control-brand   { accent-color: hsl(218, 78%, 50%); } /* custom checkbox/radio color */
 .link-highlight {
   color: hsl(215, 28%, 17%);

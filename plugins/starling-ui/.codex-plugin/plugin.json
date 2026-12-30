@@ -28,7 +28,7 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Use $starling-ui to review this interface and list concrete hierarchy, spacing, typography, color, depth, media, and polish fixes.",
+      "Use $starling-ui:starling-ui to review this interface and list concrete hierarchy, spacing, typography, color, depth, media, and polish fixes.",
       "Design a constrained spacing, typography, HSL color, and elevation system for this web app."
     ],
     "screenshots": []

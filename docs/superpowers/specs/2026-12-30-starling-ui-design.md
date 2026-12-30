@@ -1,3 +1,15 @@
+---
+type: design-spec
+title: Starling UI design specification
+description: Approved scope, packaging architecture, reference partition, source-diagram errata, and verification plan for the Starling UI skill.
+tags: [starling-ui, design-spec, agent-skills]
+status: approved
+sources:
+  - id: refactoring-ui-zh
+    resource: https://github.com/ShanireZ/refactoring-ui-zh/tree/ec3aa7342c4b8fe9455f8d78246972397753b288
+    title: ShanireZ/refactoring-ui-zh at commit ec3aa7342c4b8fe9455f8d78246972397753b288
+---
+
 # Starling UI — Approved Design Specification
 
 Date: 2026-12-30
@@ -49,7 +61,7 @@ Distill all UI design knowledge from `ShanireZ/refactoring-ui-zh` (commit `ec3aa
 - `references/01-process-and-systems.md` — Ch 1: Starting from Scratch (5 H2 / 12 H3)
 - `references/02-visual-hierarchy.md` — Ch 2: Hierarchy is Everything (8 H2 / 7 H3)
 - `references/03-layout-and-spacing.md` — Ch 3: Layout and Spacing (6 H2 / 11 H3; includes 16-stop `16px`-base scale)
-- `references/04-typography.md` — Ch 4: Designing Text (8 H2 / 16 H3; includes 11-stop hand-crafted type scale, system font stack, `em` trap, modular scale decimals)
+- `references/04-typography.md` — Ch 4: Designing Text (8 H2 / 16 H3, plus 1 supplemental `CJK / Non-Latin Adaptation Note` H2; includes 11-stop hand-crafted type scale, system font stack, `em` trap, modular scale decimals)
 - `references/05-color-and-accessibility.md` — Ch 5: Working with Color (7 H2 / 12 H3; includes HSL/HSB, 100–900 ramp, HSP formula, cool/warm grey HSL stops, WCAG AA/AAA, hue rotation, non-color redundancy)
 - `references/06-depth-and-elevation.md` — Ch 6: Creating Depth (5 H2 / 9 H3; includes physical lighting, 5-step single & two-layer shadows, flat depth, overlap + invisible border)
 - `references/07-images-and-media.md` — Ch 7: Working with Images (4 H2 / 10 H3; includes scrim/contrast/3-step tint/zero-offset halo, icon/screenshot/favicon scaling, cover crop & bleed prevention)
