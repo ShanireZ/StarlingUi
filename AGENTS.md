@@ -11,8 +11,8 @@ clean-room English synthesis of UI design concepts inspired by *Refactoring UI*
 `ec3aa7342c4b8fe9455f8d78246972397753b288`), excluding that repository's
 `tools/` pipeline and `assets/` images.
 
-This is a local Git repository on `main` with no remote configured. Product
-decisions and approved scope live in
+This is an independent public Git repository on `main`, backed by GitHub
+`ShanireZ/StarlingUi`. Product decisions and approved scope live in
 [`docs/superpowers/specs/2026-12-30-starling-ui-design.md`](docs/superpowers/specs/2026-12-30-starling-ui-design.md).
 
 Read first:

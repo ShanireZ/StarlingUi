@@ -14,7 +14,7 @@ sources:
 
 Date: 2026-12-30
 Status: Approved by owner
-Target directory: `D:\WorkSpace\StarlingUi`
+Repository: `ShanireZ/StarlingUi` (public)
 
 ## 1. Intent and Why
 
@@ -52,7 +52,7 @@ Distill all UI design knowledge from `ShanireZ/refactoring-ui-zh` (commit `ec3aa
 | Copyright & rewriting | Clean-room original synthesis; zero `assets/` images copied; explicit provenance & non-grant notice |
 | License (original text & packaging) | `GPL-3.0-only` (unmodified FSF GPL v3 in `LICENSE`/`LICENSE.txt`, version-3-only grant + third-party non-grant boundary in `NOTICE`/`NOTICE.txt`) |
 | Invocation | Model-invoked (`allow_implicit_invocation: true`) |
-| Git & workspace index | Local Git repo on `main` (no remote, no push); add row to `D:\WorkSpace\Docs\agents\projects.md` |
+| Git & workspace index | Git repo on `main`, backed by public GitHub `ShanireZ/StarlingUi`; registered in the workspace `Docs/agents/projects.md` |
 | README editions | Synchronized EN (`README.md`), `README.zh-CN.md`, `README.zh-TW.md`, `README.ja.md` |
 
 ## 4. Architecture & Reference Partition
@@ -86,4 +86,4 @@ Distill all UI design knowledge from `ShanireZ/refactoring-ui-zh` (commit `ec3aa
 4. JSON/YAML manifest validation verifying matching `name`, `version` (`0.1.0`), `license` (`GPL-3.0-only`), and entry paths across `.agents/`, `.claude-plugin/`, `plugin.json`, `.codex-plugin/`, and `openai.yaml`.
 5. Local Markdown link/anchor verification across the repository.
 6. Automated coverage check confirming all **50 H2**, **85 H3**, and **103 glossary entries** map cleanly with zero omissions.
-7. `git diff --check` in `StarlingUi/` and `node Docs/check-context-budget.mjs` from `D:\WorkSpace` after updating `Docs/agents/projects.md`.
+7. `git diff --check` in `StarlingUi/` and `node Docs/check-context-budget.mjs` from the containing workspace root after updating `Docs/agents/projects.md`.
