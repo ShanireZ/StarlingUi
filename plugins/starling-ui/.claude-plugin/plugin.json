@@ -1,0 +1,9 @@
+{
+  "name": "starling-ui",
+  "version": "0.1.0",
+  "description": "Design, refactor, and audit developer-built web and app interfaces using constrained scales, visual hierarchy, color accessibility, depth, media rules, and component polish.",
+  "author": {
+    "name": "ShanireZ"
+  },
+  "license": "GPL-3.0-only"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "starling-ui-marketplace",
+  "interface": {
+    "displayName": "Starling UI"
+  },
+  "plugins": [
+    {
+      "name": "starling-ui",
+      "source": {
+        "source": "local",
+        "path": "./plugins/starling-ui"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

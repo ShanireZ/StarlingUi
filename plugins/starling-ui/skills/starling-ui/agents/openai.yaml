@@ -1,0 +1,6 @@
+interface:
+  display_name: "Starling UI"
+  short_description: "Practical UI design, refactoring, and review guidance."
+  default_prompt: "Use $starling-ui to design, refactor, or audit this web or app interface using constrained scales, hierarchy, color, depth, media, and polish rules."
+policy:
+  allow_implicit_invocation: true

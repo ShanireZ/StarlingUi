@@ -1,0 +1,13 @@
+{
+  "name": "starling-ui-marketplace",
+  "description": "Practical UI design, refactoring, and review guidance with the portable Starling UI skill.",
+  "owner": {
+    "name": "ShanireZ"
+  },
+  "plugins": [
+    {
+      "name": "starling-ui",
+      "source": "./plugins/starling-ui"
+    }
+  ]
+}

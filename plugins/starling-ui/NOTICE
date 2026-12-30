@@ -1,0 +1,28 @@
+Starling UI
+Copyright (C) 2026 ShanireZ
+SPDX-License-Identifier: GPL-3.0-only
+
+Original skill prose, checklists, CSS/HTML examples, structure, and packaging
+in Starling UI are licensed under the GNU General Public License, version 3
+only.
+
+The full license text is in the accompanying LICENSE file (LICENSE.txt for the
+standalone skill). References to later versions in the standard license
+appendix are examples and do not expand this project grant.
+
+Source Provenance and Third-Party Rights Boundary
+-------------------------------------------------
+Starling UI is a clean-room English synthesis of UI design concepts and
+techniques inspired by Refactoring UI (Adam Wathan & Steve Schoger,
+https://www.refactoringui.com/), consulted via the unofficial Chinese study
+reference repository ShanireZ/refactoring-ui-zh at commit
+ec3aa7342c4b8fe9455f8d78246972397753b288 (excluding its tools/ pipeline and
+assets/ images).
+
+No verbatim translated prose and none of the copyrighted illustrations from
+Refactoring UI or ShanireZ/refactoring-ui-zh/assets/ are included in this
+package. Starling UI does not claim ownership of, nor grant any license to,
+the underlying Refactoring UI book, its original text, its Chinese translation,
+or its illustrations; those remain the property of their respective rights
+holders. Product names, brand names, typeface names, and author names cited
+for attribution or illustration belong to their respective owners.

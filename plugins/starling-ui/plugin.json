@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "starling-ui",
+  "version": "0.1.0",
+  "description": "Design, refactor, and audit developer-built web and app interfaces using constrained scales, visual hierarchy, color accessibility, depth, media rules, and component polish.",
+  "author": {
+    "name": "ShanireZ"
+  },
+  "license": "GPL-3.0-only",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Starling UI",
+        "shortDescription": "Practical UI design & refactoring rules",
+        "longDescription": "Design, refactor, and audit developer-built web and app interfaces with systematic visual hierarchy, spacing and type scales, HSL color systems, accessible contrast, physical lighting and elevation, media handling, and component polish.",
+        "developerName": "ShanireZ",
+        "category": "Design",
+        "defaultPrompt": "Use $starling-ui:starling-ui to review and refactor this interface's hierarchy, spacing, typography, color, depth, media, and polish."
+      }
+    }
+  }
+}
